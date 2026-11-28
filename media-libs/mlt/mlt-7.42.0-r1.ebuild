@@ -8,11 +8,12 @@ inherit python-single-r1 cmake flag-o-matic locale-utils toolchain-funcs
 
 DESCRIPTION="Open source multimedia framework for television broadcasting"
 HOMEPAGE="https://www.mltframework.org/"
-SRC_URI="https://github.com/mltframework/${PN}/releases/download/v${PV}/${P}.tar.gz"
+SRC_URI="https://github.com/mltframework/${PN}/releases/download/v7.42.0/${PN}-7.42.0.tar.gz"
 
 LICENSE="LGPL-2.1 gpl? ( GPL-2 GPL-3 )"
 SLOT="0/$(ver_cut 1)"
 KEYWORDS="amd64 arm64 ~loong ~ppc64 ~riscv ~x86"
+S="${WORKDIR}/${PN}-7.42.0"
 
 IUSE="debug ffmpeg frei0r +gpl gtk jack ladspa libplacebo libsamplerate lv2 opencv openfx
 opengl python qt6 rtaudio rnnoise rubberband sdl sox test vdpau vidstab vorbis xine xml"
